@@ -1,2 +1,2 @@
 The earliest true version.
-It revolved around various things to strengthen the thing.
+It revolved around various tasks to strengthen the code.
