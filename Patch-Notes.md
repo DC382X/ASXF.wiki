@@ -1,6 +1,6 @@
-### v5.0.1
+### [v5.0.1](https://github.com/DC382X/ASXF/wiki/v.5#v501)
 * Center Checkbox added
-## v5.0.0 - Two Worlds
+## [v5.0.0 - Community and Codes/Two Worlds](https://github.com/DC382X/ASXF/wiki/v.5)
 * Allows "dual" bookmarks to be made.
 * Many things can now be condensed due to `<details>` and `<summary>` elements.
 ## [v4.0.0 - The More You Know](https://github.com/DC382X/ASXF/wiki/v.4)
