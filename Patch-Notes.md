@@ -3,7 +3,7 @@
 ## v5.0.0 - Two Worlds
 * Allows "dual" bookmarks to be made.
 * Many things can now be condensed due to `<details>` and `<summary>` elements.
-## [v4.0.0 - The more you know](https://github.com/DC382X/ASXF/wiki/v.4)
+## [v4.0.0 - The More You Know](https://github.com/DC382X/ASXF/wiki/v.4)
 * Added more tips under help.
 * Added link to Github.
 * Various updates to the Github
